@@ -1,9 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import '../styles/banner.css'
-import { FaShip, FaTrain } from 'react-icons/fa';
-import { MdFlight } from 'react-icons/md';
 import { useNavigate } from 'react-router-dom';
-import axios from 'axios'
 import { toast } from 'react-toastify';
 import { db } from '../firebase';
 
