@@ -136,12 +136,12 @@ function About() {
 
         
         <div className='pat_contain'>
-            <img src='/assets/pat1.jpg' alt='' />
-            <img src='/assets/pat2.jpg' alt='' />
-            <img src='/assets/pat3.jpg' alt='' />
-            <img src='/assets/pat4.jpg' alt='' />
-            <img src='/assets/pat5.jpg' alt='' />
-            <img src='/assets/pat6.jpg' alt='' />
+            <img src='/assets/pat1.jpg' alt="freight shipping service"/>
+            <img src='/assets/pat2.jpg' alt="freight shipping service" />
+            <img src='/assets/pat3.jpg' alt="freight shipping service"/>
+            <img src='/assets/pat4.jpg' alt="freight shipping service" />
+            <img src='/assets/pat5.jpg' alt="freight shipping service" />
+            <img src='/assets/pat6.jpg' alt="freight shipping service" />
         </div>
 
         <div style={{width:'100%', height:'50px'}} ></div>
