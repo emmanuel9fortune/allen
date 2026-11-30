@@ -1,5 +1,5 @@
 import React from 'react'
-import {Page, Text, Image, Document, StyleSheet, View, PDFViewer} from '@react-pdf/renderer'
+import {Page, Text, Image, Document, StyleSheet, View} from '@react-pdf/renderer'
 
 
 const styles = StyleSheet.create({
