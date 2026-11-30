@@ -21,7 +21,7 @@ function Quote() {
                             {label: 'Road fright' , value: 'Road fright'},
                         ]} 
                         onChange={(value)=> setfright(value)}
-                        placeholder='Select Fright Type'
+                        placeholder={firght && 'Select Fright Type'}
                     />
                 </div>
                 <div className='quote_form_input_field' >
