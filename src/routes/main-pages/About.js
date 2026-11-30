@@ -2,7 +2,7 @@ import React from 'react'
 import Header from '../../components/Navbar'
 import { Link } from 'react-router-dom'
 import BottomBar from '../../components/Footer'
-import { FaBox, FaFile, FaPlane, FaShip } from 'react-icons/fa6'
+import { FaBox, FaPlane, FaShip } from 'react-icons/fa6'
 import { FaCar, FaFilePdf } from 'react-icons/fa'
 import SEO from '../../components/SEO'
 
@@ -20,7 +20,7 @@ function About() {
             <div className='banner_container_overlay' style={{display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', paddingTop:'50px'}} >
                 <div style={{width:'100%', height:'50px'}} ></div>
                 <h3>ABOUT US</h3>
-                <div style={{display:'flex', alignItems:'center', color:'white', alignItems:'center', margin:'20px 0'}}>
+                <div style={{display:'flex', color:'white', alignItems:'center', margin:'20px 0'}}>
                     <Link to={'/'} style={{color:'white', margin:'0 5px', textDecoration:'none'}}>HOME </Link>
                     <p> | ABOUT US</p>
                 </div>
