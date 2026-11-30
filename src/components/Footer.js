@@ -1,11 +1,10 @@
 import React, { useState } from 'react'
-import { FaAngleDown, FaAngleRight, FaFacebookF, FaLinkedinIn, FaXTwitter, FaYoutube } from 'react-icons/fa6'
+import { FaFacebookF, FaLinkedinIn, FaXTwitter, FaYoutube } from 'react-icons/fa6'
 import { Link, useNavigate } from 'react-router-dom'
 import '../styles/footer.css'
 
 function BottomBar() {
 
-    const [link1, setlink1] = useState(false)
     const [link2, setlink2] = useState(false)
 
     const navigate = useNavigate()
