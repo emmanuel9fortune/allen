@@ -18,7 +18,7 @@ function Request() {
             <div className='banner_container_overlay' style={{display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', paddingTop:'50px'}} >
                 <div style={{width:'100%', height:'50px'}} ></div>
                 <h3>REQUEST A QUOTE</h3>
-                <div style={{display:'flex', alignItems:'center', color:'white', alignItems:'center', margin:'20px 0'}}>
+                <div style={{display:'flex', color:'white', alignItems:'center', margin:'20px 0'}}>
                     <Link to={'/'} style={{color:'white', margin:'0 5px', textDecoration:'none'}}>HOME </Link>
                     <p> | REQUEST A QUOTE</p>
                 </div>
