@@ -95,7 +95,7 @@ function Banner() {
 
           <div className='pack_storage_boxe'>
             <div>
-              <img src='/assets/ship.png' />
+              <img src='/assets/ship.png' alt="freight shipping service" />
 
               <h3>SEA SHIPPING</h3>
             </div>
@@ -105,7 +105,7 @@ function Banner() {
 
           <div className='pack_storage_boxe'>
             <div>
-              <img src='/assets/plane.png' />
+              <img src='/assets/plane.png' alt="freight shipping service"/>
 
               <h3>AIR SHIPPING</h3>
             </div>
@@ -115,7 +115,7 @@ function Banner() {
 
           <div className='pack_storage_boxe'>
             <div>
-              <img src='/assets/train.png' />
+              <img src='/assets/train.png' alt="freight shipping service"/>
 
               <h3>LAND SHIPPING</h3>
             </div>
