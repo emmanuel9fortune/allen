@@ -4,15 +4,15 @@ import "firebase/compat/auth";
 import {getStorage} from 'firebase/storage';
 
 
-const firebaseConfig = {
-  apiKey: "AIzaSyBO505u5S1nQCvwifG8fA8DIIwOfRHCV9E",
-  authDomain: "consignmentb.firebaseapp.com",
-  projectId: "consignmentb",
-  storageBucket: "consignmentb.firebasestorage.app",
-  messagingSenderId: "343124732900",
-  appId: "1:343124732900:web:20cbbe28b9b27c5b4ef5f1",
-  measurementId: "G-LCWLNT8ZLN"
-};
+ const firebaseConfig = {
+   apiKey: "AIzaSyDawTmxVKgHG0a7tPgq4PXTk9fdlsyupW8",
+   authDomain: "allendelivery-b0abc.firebaseapp.com",
+   projectId: "allendelivery-b0abc",
+   storageBucket: "allendelivery-b0abc.appspot.com",
+   messagingSenderId: "49913758493",
+   appId: "1:49913758493:web:bccbdb41d84e3a8a1217f4",
+   measurementId: "G-9ZVSW08P69"
+ };
 
 const app = firebase.initializeApp(firebaseConfig)
 
